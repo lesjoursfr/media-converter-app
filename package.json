@@ -63,12 +63,21 @@
 		"globals": "17.13.0",
 		"mocha": "12.0.3",
 		"prettier": "3.9.10",
-		"ts-node": "10.9.2",
+		"tsx": "4.23.15",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.72.0"
 	},
+	"allowScripts": {
+		"electron-winstaller": true,
+		"esbuild": true,
+		"fs-xattr": true,
+		"macos-alias": true
+	},
 	"dependenciesMeta": {
 		"electron-winstaller": {
+			"built": true
+		},
+		"esbuild": {
 			"built": true
 		},
 		"fs-xattr": {
